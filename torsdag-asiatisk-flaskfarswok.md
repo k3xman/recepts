@@ -1,4 +1,4 @@
-# Torsdag – Asiatisk fläskfärswok med nudlar
+# Asiatisk fläskfärswok med nudlar
 
 **Portioner:** 3  
 **Tid:** cirka 20 minuter
